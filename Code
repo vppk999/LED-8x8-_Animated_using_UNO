@@ -2,8 +2,8 @@
 #include <LedControl.h>
 
 int buttonPin = 2;
-int DIN = 0;
-int CS =  1;
+int DIN = 11;
+int CS =  7;
 int CLK = 3;
 
 int numb=1;
